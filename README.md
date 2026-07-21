@@ -15,3 +15,6 @@ This project simulates the quantum behavior of entangled subatomic particles in 
    ```bash
    git remote add origin https://github.com/Farhanillahiclass/quantum_star_simulation.git
    git push -u origin main 
+
+## 📈 Simulation Output Visual
+![Quantum State Plot](quantum_state_plot.png)   
